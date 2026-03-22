@@ -1,0 +1,5 @@
+{
+  "name": "Склад34 - Sima-Land to WB",
+  "description": "Веб-приложение для синхронизации остатков и цен между Sima-Land и Wildberries",
+  "requestFramePermissions": []
+}
